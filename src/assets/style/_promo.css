@@ -1,0 +1,25 @@
+.promo {
+    background: #F5F7FA;
+    padding: 96px 0px;
+} 
+
+.promo__content {
+    display: flex;
+    align-items: center;
+    gap: 104px;
+}
+
+.promo__group p {
+    margin-bottom: 32px;
+}
+
+.button_primary-xl {
+    font-family: "Inter", sans-serif;
+    background-color: #4CAF4F;
+    padding: 14px 32px;
+    border-radius: 4px;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #F5F7FA;
+}

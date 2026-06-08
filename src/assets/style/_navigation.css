@@ -1,0 +1,16 @@
+.desctop-navigation {
+    padding: 22px 0;
+
+    .nav-link {
+        color: black;
+    }
+}
+
+.desctop-navigation__list-element_active {
+    font-weight: 500;
+}
+
+.desctop-navigation__button {
+    display: flex;
+    gap: 14px;
+}
